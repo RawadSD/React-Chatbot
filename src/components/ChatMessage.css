@@ -22,3 +22,8 @@
 .chat-message-profile {
   width: 45px;
 }
+.chat-message-profile-user {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
